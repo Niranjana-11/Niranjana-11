@@ -1,86 +1,112 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F9A8D4,50:C4B5FD,100:A78BFA&height=190&section=header&text=Niranjana%20Rajesh&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=%E2%9C%A8%20AI%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Computer%20Vision%20%E2%9C%A8&descAlignY=60&descSize=17" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,45:7F1D1D,100:D97706&height=200&section=header&text=NIRANJANA%20RAJESH&fontColor=F8FAFC&fontSize=46&fontAlignY=40&desc=AI%20%C2%B7%20MACHINE%20LEARNING%20%C2%B7%20COMPUTER%20VISION&descAlignY=62&descSize=16" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F472B6&center=true&vCenter=true&width=900&height=45&lines=Hi+there!+%F0%9F%8C%B8;Computer+Science+and+Engineering+(Artificial+Intelligence)+Undergraduate;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Building+with+Computer+Vision+%26+LLMs+%F0%9F%91%80;IEEE+SPICES+2026+Author+%F0%9F%93%84;Turning+coffee+and+code+into+cool+projects+%E2%98%95" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1300&color=F0B429&center=true&vCenter=true&width=900&height=45&lines=INITIALIZING+PROFILE...;CLASS%3A+COMPUTER+SCIENCE+AND+ENGINEERING+(ARTIFICIAL+INTELLIGENCE)+UNDERGRADUATE;SPECIALTY%3A+COMPUTER+VISION+%7C+LLMs+%7C+AUTONOMOUS+SYSTEMS;PUBLISHED%3A+IEEE+SPICES+2026;STATUS%3A+OPEN+TO+INTERNSHIPS+%26+PLACEMENTS" />
 </p>
 
+<br>
+
+## 🔴 PERSONNEL FILE
+
+```text
+┌────────────────────────────────────────────────────┐
+│  PERSONNEL FILE  //  NIRANJANA RAJESH              │
+├────────────────────────────────────────────────────┤
+│  CODENAME  : Niranjana                             │
+│  ROLE      : AI / ML Developer                     │
+│  ACADEMY   : MITS, Varikoli                        │
+│  DEGREE    : B.Tech CSE (Artificial Intelligence)  │
+│  BASE      : Kerala, India                         │
+│  SPECIALTY : Computer Vision · LLMs · Robotics     │
+│  PUBLISHED : IEEE SPICES 2026                      │
+│  STATUS    : ● Open to internships & placements    │
+└────────────────────────────────────────────────────┘
+```
+
 ---
 
-### 🌷 About me
+## ⚡ CORE ABILITIES
 
-🎀 B.Tech in **Computer Science and Engineering (Artificial Intelligence)** at Muthoot Institute of Technology and Science, Varikoli<br>
-🌸 Love building things with **computer vision** and **LLMs**<br>
-💜 IEEE SPICES 2026 author: *CAMRO, AI-Based Victim Detection Rescue Robot*<br>
-🦋 Currently exploring agentic AI and deploying local LLMs<br>
-🧠 AI & ML Intern at EWB Courses: integrated **Llama 3.2** (Ollama + LangChain) and deployed it on Linux with nginx<br>
-🛡️ Built **NeonGuard**, a real-time A/V censoring pipeline using OpenCV, MediaPipe and faster-whisper<br>
-🤖 Built **CAMRO**, an autonomous rescue robot with Arduino, ESP32-CAM and YOLO<br>
-📚 Built **Reviso**, an AI study assistant that answers questions from your notes<br>
-🎨 Creative Lead at CIC Club, MITS<br>
-🏆 Hackathons and workshops: TinkHerHack 4.0, YOLO Hands-On Workshop, India AI Impact Summit (Pre-Event)<br>
-
-> ✨ *"Always building, always growing."*
+```text
+Python            █████████░  90%
+Computer Vision   ████████░░  80%
+Machine Learning  ███████░░░  70%
+LLM Apps          ███████░░░  70%
+React             ██████░░░░  60%
+C / Java          ██████░░░░  60%
+```
 
 ---
 
-### 💌 Let's connect
+## 🛠️ ARSENAL
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/-niranjana-rajesh"><img src="https://img.shields.io/badge/LinkedIn-F9A8D4?style=for-the-badge" /></a>
-  <a href="mailto:niranjanarajesh3210@gmail.com"><img src="https://img.shields.io/badge/Email-C4B5FD?style=for-the-badge" /></a>
+  <b>LANGUAGES</b><br>
+  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&labelColor=111827&logo=python&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/C-111827?style=flat-square&labelColor=111827&logo=c&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/Java-111827?style=flat-square&labelColor=111827&logo=openjdk&logoColor=F0B429" />
+  <br><br>
+  <b>AI &amp; VISION</b><br>
+  <img src="https://img.shields.io/badge/OpenCV-111827?style=flat-square&labelColor=111827&logo=opencv&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/YOLO-111827?style=flat-square&labelColor=111827" />
+  <img src="https://img.shields.io/badge/MediaPipe-111827?style=flat-square&labelColor=111827&logo=google&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/LangChain-111827?style=flat-square&labelColor=111827&logo=langchain&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/Ollama-111827?style=flat-square&labelColor=111827&logo=ollama&logoColor=F0B429" />
+  <br><br>
+  <b>WEB &amp; DATA</b><br>
+  <img src="https://img.shields.io/badge/React-111827?style=flat-square&labelColor=111827&logo=react&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&labelColor=111827&logo=mysql&logoColor=F0B429" />
+  <br><br>
+  <b>TOOLS</b><br>
+  <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&labelColor=111827&logo=linux&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/Nginx-111827?style=flat-square&labelColor=111827&logo=nginx&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/Arduino-111827?style=flat-square&labelColor=111827&logo=arduino&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/Git-111827?style=flat-square&labelColor=111827&logo=git&logoColor=F0B429" />
+  <img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&labelColor=111827&logo=github&logoColor=F0B429" />
 </p>
 
 ---
 
-### 🧁 Tech stack
+## 🎯 MISSION LOG
 
-<p align="center">
-  <b>💻 Languages</b><br>
-  <img src="https://img.shields.io/badge/Python-2D1B4E?style=flat-square&logo=python&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/C-2D1B4E?style=flat-square&logo=c&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/Java-2D1B4E?style=flat-square&logo=openjdk&logoColor=F9A8D4" />
-  <br><br>
-  <b>🧠 AI &amp; Computer Vision</b><br>
-  <img src="https://img.shields.io/badge/OpenCV-2D1B4E?style=flat-square&logo=opencv&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/YOLO-2D1B4E?style=flat-square" />
-  <img src="https://img.shields.io/badge/MediaPipe-2D1B4E?style=flat-square&logo=google&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/LangChain-2D1B4E?style=flat-square&logo=langchain&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/Ollama-2D1B4E?style=flat-square&logo=ollama&logoColor=F9A8D4" />
-  <br><br>
-  <b>🌐 Web &amp; Database</b><br>
-  <img src="https://img.shields.io/badge/React-2D1B4E?style=flat-square&logo=react&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/MySQL-2D1B4E?style=flat-square&logo=mysql&logoColor=F9A8D4" />
-  <br><br>
-  <b>🛠️ Tools</b><br>
-  <img src="https://img.shields.io/badge/Linux-2D1B4E?style=flat-square&logo=linux&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/Nginx-2D1B4E?style=flat-square&logo=nginx&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/Arduino-2D1B4E?style=flat-square&logo=arduino&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/Git-2D1B4E?style=flat-square&logo=git&logoColor=F9A8D4" />
-  <img src="https://img.shields.io/badge/GitHub-2D1B4E?style=flat-square&logo=github&logoColor=F9A8D4" />
-</p>
-
----
-
-### 🎀 Favourite projects
-
-| | project | about |
+| Mission | Objective | Arsenal |
 |---|---|---|
-| 🛡️ | **NeonGuard** | real-time censoring of faces, gestures and profanity in live A/V |
-| 🤖 | **CAMRO** | rescue robot that finds humans using YOLO + ESP32-CAM |
-| 📚 | **Reviso** | upload notes → get answers and predicted exam questions |
-| 🧠 | **VISCO** | AI extension that helps you stop doomscrolling |
+| **OPERATION NEONGUARD** | Real-time A/V censoring: blurs faces and offensive gestures, replaces profanity with beeps | Python · OpenCV · faster-whisper · MediaPipe |
+| **OPERATION CAMRO** | Autonomous rescue robot that detects humans using YOLO. *Published at IEEE SPICES 2026* | Arduino · ESP32-CAM · YOLO |
+| **OPERATION REVISO** | AI study assistant: upload notes, get answers and predicted exam questions | Python · React |
+| **OPERATION VISCO** | AI-based extension for avoiding doomscrolling | JavaScript |
 
 ---
 
-### 📊 My stats
+## 📂 FIELD RECORD
+
+| Year | Assignment |
+|---|---|
+| **2026** | **AI & ML Intern**, EWB Courses: integrated Llama 3.2 (Ollama + LangChain) and deployed it on Linux with nginx |
+| **2026** | **Co-author**, *CAMRO: AI-Based Victim Detection Rescue Robot*, IEEE SPICES 2026 |
+| **2026** | **Participant**: TinkHerHack 4.0, YOLO Hands-On Workshop, India AI Impact Summit (Pre-Event) |
+| **Ongoing** | **Creative Lead**, CIC Club, MITS Varikoli |
+
+---
+
+## 📡 ESTABLISH CONTACT
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Niranjana-11&show_icons=true&hide_border=true&hide_rank=true&bg_color=1a1025&title_color=F472B6&text_color=E9D5FF&icon_color=C4B5FD" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niranjana-11&layout=compact&hide_border=true&bg_color=1a1025&title_color=F472B6&text_color=E9D5FF" />
+  <a href="https://www.linkedin.com/in/-niranjana-rajesh"><img src="https://img.shields.io/badge/LINKEDIN-7F1D1D?style=for-the-badge" /></a>
+  <a href="mailto:niranjanarajesh3210@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D97706?style=for-the-badge" /></a>
+</p>
+
+---
+
+## 📊 INTEL
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Niranjana-11&show_icons=true&hide_border=false&hide_rank=true&bg_color=0B0F1A&border_color=7F1D1D&title_color=F0B429&text_color=E5E7EB&icon_color=DC2626" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niranjana-11&layout=compact&hide_border=false&bg_color=0B0F1A&border_color=7F1D1D&title_color=F0B429&text_color=E5E7EB" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:C4B5FD,100:F9A8D4&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,55:7F1D1D,100:0B0F1A&height=100&section=footer" />
 </p>
