@@ -11,15 +11,17 @@
 ### UNIT-01
 
 ```text
-         [ ]
-          |
-     .-========-.         UNIT      : UNIT-01 / Niranjana Rajesh
-     | (o)  (o) |         CLASS     : AI Engineer (in training)
-     |   ____   |         ORIGIN    : Kerala, India
-     |  |____|  |         ACADEMY   : MITS, Varikoli
-     '-========-'         DEGREE    : B.Tech CSE (Artificial Intelligence)
-      /|  ||  |\          PUBLISHED : IEEE SPICES 2026
-     /_|__||__|_\         MISSION   : Build machines that see, think and act
+      .---.
+      | o |
+  .---'---'---.        UNIT      : UNIT-01 / Niranjana Rajesh
+ /  .-.   .-.  \       CLASS     : AI Engineer (in training)
+|  ( @ ) ( @ )  |      ORIGIN    : Kerala, India
+ \  '-'   '-'  /       ACADEMY   : MITS, Varikoli
+  |   .---.   |        DEGREE    : B.Tech CSE (Artificial Intelligence)
+  |   '---'   |        PUBLISHED : IEEE SPICES 2026
+  '--.-----.--'        MISSION   : Build machines that see, think and act
+   __|     |__
+  |__|     |__|
 ```
 
 ---
@@ -125,12 +127,15 @@ flowchart LR
 
 ### TELEMETRY
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Niranjana-11&show_icons=true&hide_rank=true&bg_color=0A0F1F&border_color=0E7490&title_color=00E5FF&text_color=E2E8F0&icon_color=FF6B35" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niranjana-11&layout=compact&bg_color=0A0F1F&border_color=0E7490&title_color=00E5FF&text_color=E2E8F0" />
-</p>
-
 ```text
+$ telemetry --user Niranjana-11
+
+PUBLIC REPOS     11
+TOP LANGUAGES    Python      ██████░░░░  55%
+                 JavaScript  ██░░░░░░░░  25%
+                 HTML        ██░░░░░░░░  18%
+PUBLICATIONS     1  (IEEE SPICES 2026)
+
 > UNIT-01 STATUS: learning, building, improving.
 ```
 
